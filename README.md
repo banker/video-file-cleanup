@@ -1,4 +1,4 @@
-# Video Cleanup
+# Video File Cleanup
 
 Find large video files under your home folder, compress them to a reasonable
 size, and group the originals into one folder so you can review and delete them.
